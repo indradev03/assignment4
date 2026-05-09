@@ -1,4 +1,5 @@
 import 'package:assignment4/models/employee_model.dart';
+import 'package:assignment4/utils/my_snackbar.dart';
 import 'package:flutter/material.dart';
 
 class EmployeeView extends StatefulWidget {
@@ -199,10 +200,9 @@ class _EmployeeViewState extends State<EmployeeView> {
                         _passController.clear();
                         _selectedDepartment = null;
 
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          const SnackBar(
-                            content: Text("Employee Added Successfully"),
-                          ),
+                        showMySnackBar(
+                          context: context,
+                          message: "Employee Added Successfully",
                         );
                       }
                     },
@@ -240,6 +240,12 @@ class _EmployeeViewState extends State<EmployeeView> {
                                   setState(() {
                                     _employees.removeAt(index);
                                   });
+
+                                  showMySnackBar(
+                                    context: context,
+                                    message: "Employee Deleted Successfully",
+                                    color: Colors.red,
+                                  );
                                 },
                               ),
                             ),
