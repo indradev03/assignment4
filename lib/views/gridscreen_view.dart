@@ -6,7 +6,7 @@ class GridscreenView extends StatelessWidget {
   final List<Map<String, String>> items = const [
     {"name": "Loki", "image": "assets/images/loki.jpg"},
     {
-      "name": "Thanos",
+      "name": "Thano",
       "image":
           "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZYUC5ncsc0ElX13aKpgC8IxCXuP_zPD3gtRKHQOWXE3DlIG5EeMVyKVPJJ1wOtO6Yry85kvRbBwCck1dz4MMsu-z7gOf8scz7PPODjlKxPw&s=10",
     },
